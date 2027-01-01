@@ -6,146 +6,336 @@
 <title>मुंजाभाऊ यांची ॲप्स</title>
 <meta name="description" content="मुंजाभाऊ निवृत्ती गायकवाड यांनी तयार केलेली मराठी Android ॲप्स — कापूस वेचणी, शेती खर्च, एकादशी आठवण, आकाशवाणी रेडिओ व इतर.">
 <style>
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: system-ui, "Noto Sans Devanagari", sans-serif; background:#f4f7f0; color:#1c2a1c; }
-  header { background:linear-gradient(135deg,#2e7d32,#558b2f); color:#fff; text-align:center; padding:28px 16px 22px; }
-  header h1 { margin:0 0 6px; font-size:1.9rem; }
-  header p { margin:0; opacity:.92; }
-  main { max-width:860px; margin:0 auto; padding:16px 12px 8px; display:grid; gap:14px; }
-  @media (min-width:640px) { main { grid-template-columns:1fr 1fr; } }
-  .card { background:#fff; border-radius:16px; padding:16px; display:flex; gap:14px; box-shadow:0 2px 8px rgba(0,0,0,.08); }
-  .icon { width:72px; height:72px; border-radius:16px; flex:0 0 72px; object-fit:cover; background:#e8f0e2; }
-  .info h2 { margin:0 0 4px; font-size:1.2rem; }
-  .info p { margin:0 0 6px; line-height:1.45; }
-  .meta { color:#5a6b5a; font-size:.9rem; }
-  .btn { display:inline-block; margin-top:6px; background:#2e7d32; color:#fff; text-decoration:none; font-weight:700; padding:10px 18px; border-radius:999px; }
-  .btn:active { background:#1b5e20; }
-  .note { max-width:860px; margin:8px auto 0; padding:0 12px; }
-  .note div { background:#fff8e1; border:1px solid #ffe082; border-radius:14px; padding:14px 16px; line-height:1.55; }
-  footer { text-align:center; color:#5a6b5a; padding:22px 16px 30px; }
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Noto Sans Devanagari",sans-serif;background:#f4f7f0;color:#1c2a1c}
+header{background:linear-gradient(135deg,#2e7d32,#558b2f);color:#fff;text-align:center;padding:28px 16px 22px}
+header h1{margin:0 0 6px;font-size:1.9rem} header p{margin:0 0 4px;opacity:.92}
+main{max-width:860px;margin:0 auto;padding:16px 12px 8px;display:grid;gap:14px}
+@media(min-width:640px){main{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border-radius:16px;padding:16px;display:flex;gap:14px;box-shadow:0 2px 8px rgba(0,0,0,.08);cursor:pointer}
+.card:active{background:#eef5e8}
+.icon{width:72px;height:72px;border-radius:16px;flex:0 0 72px;object-fit:cover;background:#e8f0e2}
+.icon.big{width:96px;height:96px;flex-basis:96px}
+.info h2{margin:0 0 4px;font-size:1.2rem} .info p{margin:0 0 6px;line-height:1.45}
+.meta{color:#5a6b5a;font-size:.9rem}
+.btn{display:inline-block;margin:6px 6px 0 0;background:#2e7d32;color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px;border:0;font-size:1rem;cursor:pointer}
+.btn.light{background:#e8f0e2;color:#1b5e20}
+.btn:active{background:#1b5e20;color:#fff}
+.note{max-width:860px;margin:8px auto 0;padding:0 12px}
+.note div{background:#fff8e1;border:1px solid #ffe082;border-radius:14px;padding:14px 16px;line-height:1.55}
+footer{text-align:center;color:#5a6b5a;padding:22px 16px 30px}
+#details{max-width:860px;margin:0 auto;padding:16px 12px}
+.detail{background:#fff;border-radius:16px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.08);line-height:1.6}
+.detail h2{margin:0 0 4px;font-size:1.6rem} .detail h3{margin:22px 0 6px;color:#2e7d32}
+.detail p{margin:0 0 8px} .detail ul,.detail ol{margin:0 0 8px;padding-left:24px}
+.dhead{display:flex;gap:16px;align-items:center;margin:14px 0 6px;flex-wrap:wrap}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:640px){.shots{grid-template-columns:repeat(4,1fr)}}
+.shots img{width:100%;border-radius:12px;border:1px solid #dce8d2;display:block}
 </style>
 </head>
 <body>
 <header>
-  <h1>🌾 मुंजाभाऊ यांची ॲप्स</h1>
-  <p>मुंजाभाऊ निवृत्ती गायकवाड • लाड नांद्रा, सेलू, परभणी</p>
-  <p>शेती व रोजच्या कामासाठी मराठी Android ॲप्स</p>
+<h1>🌾 मुंजाभाऊ यांची ॲप्स</h1>
+<p>मुंजाभाऊ निवृत्ती गायकवाड - लाड नांद्रा, सेलू, परभणी</p>
+<p>शेती व रोजच्या कामासाठी मराठी Android ॲप्स</p>
+<p>ॲपवर क्लिक केल्यावर त्याची सविस्तर माहिती दिसेल.</p>
 </header>
-<main>
-    <article class="card">
-      <img class="icon" src="icons/kapus-vechani.png" alt="कापूस वेचणी आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>कापूस वेचणी</h2>
-        <p>कापूस वेचणी व रोजंदारी मजुरांचा हिशोब, खातेवही, उचल व बाकी, PDF आणि Google Drive सिंक.</p>
-        <p class="meta">आवृत्ती 26.0 &nbsp;•&nbsp; आकार 17.16 MB</p>
-        <a class="btn" href="apps/kapus-vechani.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/sheti-kharch.svg" alt="शेती खर्च आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>शेती खर्च</h2>
-        <p>खते, बी-बियाणे, औषधे व इतर शेती खर्चाची दिनांकासहित नोंद, पावती स्कॅन आणि Drive सिंक.</p>
-        <p class="meta">आवृत्ती 2.0 &nbsp;•&nbsp; आकार 17.03 MB</p>
-        <a class="btn" href="apps/sheti-kharch.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/ekadashi-aathavan.png" alt="एकादशी आठवण आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>एकादशी आठवण</h2>
-        <p>एकादशी व संकष्ट चतुर्थीच्या अगोदरच्या दिवशी रात्री ७ व त्या दिवशी सकाळी ६ वाजता आवाजात आठवण.</p>
-        <p class="meta">आवृत्ती 1.0 &nbsp;•&nbsp; आकार 6.08 MB</p>
-        <a class="btn" href="apps/ekadashi-aathavan.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/copy-save.svg" alt="कॉपी सेव आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>कॉपी सेव</h2>
-        <p>कॉपी केलेला मजकूर तारीख-वेळ व ॲपच्या नावासह सेव्ह, शोध आणि Google Drive सिंक.</p>
-        <p class="meta">आवृत्ती 2.0 &nbsp;•&nbsp; आकार 5.75 MB</p>
-        <a class="btn" href="apps/copy-save.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/akashvani-radio.svg" alt="आकाशवाणी रेडिओ आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>आकाशवाणी रेडिओ</h2>
-        <p>भारतभरची आकाशवाणी केंद्रे, मराठी केंद्रांना प्राधान्य, स्क्रीन बंद असतानाही रेडिओ व रेकॉर्डिंग.</p>
-        <p class="meta">आवृत्ती 10.0 &nbsp;•&nbsp; आकार 5.81 MB</p>
-        <a class="btn" href="apps/akashvani-radio.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/vel-sanga.svg" alt="वेळ सांगा आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>वेळ सांगा</h2>
-        <p>दर तासाला छोट्या धुननंतर मराठी, हिंदी किंवा English मध्ये वेळ बोलून सांगते.</p>
-        <p class="meta">आवृत्ती 5.0 &nbsp;•&nbsp; आकार 3.50 MB</p>
-        <a class="btn" href="apps/vel-sanga.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/battery-sanga.svg" alt="बॅटरी सांगा आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>बॅटरी सांगा</h2>
-        <p>बॅटरी १००% चार्ज झाल्यावर व २०% वर आल्यावर आवाजात संदेश.</p>
-        <p class="meta">आवृत्ती 2.0 &nbsp;•&nbsp; आकार 546 KB</p>
-        <a class="btn" href="apps/battery-sanga.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/calculator.png" alt="कॅल्क्युलेटर आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>कॅल्क्युलेटर</h2>
-        <p>मोठे आकडे, M+/M− आणि नाव देऊन हिशोब सेव्ह करण्याची सोय.</p>
-        <p class="meta">आवृत्ती 5.0 &nbsp;•&nbsp; आकार 4.47 MB</p>
-        <a class="btn" href="apps/calculator.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/jamin-mojani.svg" alt="जमीन मोजणी आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>जमीन मोजणी</h2>
-        <p>GPS व नकाशावर बिंदू टाकून शेताचे क्षेत्रफळ व अंतर मोजणे.</p>
-        <p class="meta">आवृत्ती 1.0 &nbsp;•&nbsp; आकार 6.80 MB</p>
-        <a class="btn" href="apps/jamin-mojani.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/majhi-guntavanuk.svg" alt="माझी गुंतवणूक आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>माझी गुंतवणूक</h2>
-        <p>शेअर व म्युच्युअल फंड पोर्टफोलिओ, नफा-तोटा, मराठी बातम्या आणि Drive सिंक.</p>
-        <p class="meta">आवृत्ती 5.0 &nbsp;•&nbsp; आकार 8.90 MB</p>
-        <a class="btn" href="apps/majhi-guntavanuk.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/call-history-sync.svg" alt="कॉल हिस्ट्री सिंक आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>कॉल हिस्ट्री सिंक</h2>
-        <p>Google Sign-In ने कॉल हिस्ट्री स्वतःच्या Google Sheet वर अपलोड, तारीख-नाव-नंबर फिल्टर.</p>
-        <p class="meta">आवृत्ती 3.0 &nbsp;•&nbsp; आकार 5.27 MB</p>
-        <a class="btn" href="apps/call-history-sync.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
-    <article class="card">
-      <img class="icon" src="icons/call-nav-sanga.svg" alt="कॉल नाव सांगा आयकॉन" loading="lazy">
-      <div class="info">
-        <h2>कॉल नाव सांगा</h2>
-        <p>येणाऱ्या कॉलचे नाव मराठीत बोलून सांगण्याचा प्रयत्न करणारे ॲप.</p>
-        <p class="meta">आवृत्ती 6.0 &nbsp;•&nbsp; आकार 5.39 MB</p>
-        <a class="btn" href="apps/call-nav-sanga.apk" download>⬇ डाउनलोड करा</a>
-      </div>
-    </article>
+<main id="list">
+<article class="card" onclick="showDetail('kapus-vechani')" tabindex="0" role="button" aria-label="कापूस वेचणी माहिती पहा">
+<img class="icon" src="icons/kapus-vechani.png" alt="कापूस वेचणी आयकॉन" loading="lazy">
+<div class="info"><h2>कापूस वेचणी</h2><p>कापूस वेचणी व रोजंदारी मजुरांचा हिशोब, खातेवही, उचल व बाकी, PDF आणि Google Drive सिंक.</p>
+<p class="meta">आवृत्ती 26.0 &nbsp;•&nbsp; आकार 17.16 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/kapus-vechani.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('sheti-kharch')" tabindex="0" role="button" aria-label="शेती खर्च माहिती पहा">
+<img class="icon" src="icons/sheti-kharch.svg" alt="शेती खर्च आयकॉन" loading="lazy">
+<div class="info"><h2>शेती खर्च</h2><p>खते, बी-बियाणे, औषधे व इतर शेती खर्चाची दिनांकासहित नोंद, पावती स्कॅन आणि Drive सिंक.</p>
+<p class="meta">आवृत्ती 2.0 &nbsp;•&nbsp; आकार 17.03 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/sheti-kharch.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('ekadashi-aathavan')" tabindex="0" role="button" aria-label="एकादशी आठवण माहिती पहा">
+<img class="icon" src="icons/ekadashi-aathavan.png" alt="एकादशी आठवण आयकॉन" loading="lazy">
+<div class="info"><h2>एकादशी आठवण</h2><p>एकादशी व संकष्ट चतुर्थीच्या अगोदरच्या दिवशी रात्री ७ व त्या दिवशी सकाळी ६ वाजता आवाजात आठवण.</p>
+<p class="meta">आवृत्ती 1.0 &nbsp;•&nbsp; आकार 6.08 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/ekadashi-aathavan.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('copy-save')" tabindex="0" role="button" aria-label="कॉपी सेव माहिती पहा">
+<img class="icon" src="icons/copy-save.svg" alt="कॉपी सेव आयकॉन" loading="lazy">
+<div class="info"><h2>कॉपी सेव</h2><p>कॉपी केलेला मजकूर तारीख-वेळ व ॲपच्या नावासह सेव्ह, शोध आणि Google Drive सिंक.</p>
+<p class="meta">आवृत्ती 2.0 &nbsp;•&nbsp; आकार 5.75 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/copy-save.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('akashvani-radio')" tabindex="0" role="button" aria-label="आकाशवाणी रेडिओ माहिती पहा">
+<img class="icon" src="icons/akashvani-radio.svg" alt="आकाशवाणी रेडिओ आयकॉन" loading="lazy">
+<div class="info"><h2>आकाशवाणी रेडिओ</h2><p>भारतभरची आकाशवाणी केंद्रे, मराठी केंद्रांना प्राधान्य, स्क्रीन बंद असतानाही रेडिओ व रेकॉर्डिंग.</p>
+<p class="meta">आवृत्ती 10.0 &nbsp;•&nbsp; आकार 5.81 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/akashvani-radio.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('vel-sanga')" tabindex="0" role="button" aria-label="वेळ सांगा माहिती पहा">
+<img class="icon" src="icons/vel-sanga.svg" alt="वेळ सांगा आयकॉन" loading="lazy">
+<div class="info"><h2>वेळ सांगा</h2><p>दर तासाला छोट्या धुननंतर मराठी, हिंदी किंवा English मध्ये वेळ बोलून सांगते.</p>
+<p class="meta">आवृत्ती 5.0 &nbsp;•&nbsp; आकार 3.50 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/vel-sanga.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('battery-sanga')" tabindex="0" role="button" aria-label="बॅटरी सांगा माहिती पहा">
+<img class="icon" src="icons/battery-sanga.svg" alt="बॅटरी सांगा आयकॉन" loading="lazy">
+<div class="info"><h2>बॅटरी सांगा</h2><p>बॅटरी १००% चार्ज झाल्यावर व २०% वर आल्यावर आवाजात संदेश.</p>
+<p class="meta">आवृत्ती 2.0 &nbsp;•&nbsp; आकार 546 KB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/battery-sanga.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('calculator')" tabindex="0" role="button" aria-label="कॅल्क्युलेटर माहिती पहा">
+<img class="icon" src="icons/calculator.png" alt="कॅल्क्युलेटर आयकॉन" loading="lazy">
+<div class="info"><h2>कॅल्क्युलेटर</h2><p>मोठे आकडे, M+/M− आणि नाव देऊन हिशोब सेव्ह करण्याची सोय.</p>
+<p class="meta">आवृत्ती 5.0 &nbsp;•&nbsp; आकार 4.47 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/calculator.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('jamin-mojani')" tabindex="0" role="button" aria-label="जमीन मोजणी माहिती पहा">
+<img class="icon" src="icons/jamin-mojani.svg" alt="जमीन मोजणी आयकॉन" loading="lazy">
+<div class="info"><h2>जमीन मोजणी</h2><p>GPS व नकाशावर बिंदू टाकून शेताचे क्षेत्रफळ व अंतर मोजणे.</p>
+<p class="meta">आवृत्ती 1.0 &nbsp;•&nbsp; आकार 6.80 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/jamin-mojani.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('majhi-guntavanuk')" tabindex="0" role="button" aria-label="माझी गुंतवणूक माहिती पहा">
+<img class="icon" src="icons/majhi-guntavanuk.svg" alt="माझी गुंतवणूक आयकॉन" loading="lazy">
+<div class="info"><h2>माझी गुंतवणूक</h2><p>शेअर व म्युच्युअल फंड पोर्टफोलिओ, नफा-तोटा, मराठी बातम्या आणि Drive सिंक.</p>
+<p class="meta">आवृत्ती 5.0 &nbsp;•&nbsp; आकार 8.90 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/majhi-guntavanuk.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('call-history-sync')" tabindex="0" role="button" aria-label="कॉल हिस्ट्री सिंक माहिती पहा">
+<img class="icon" src="icons/call-history-sync.svg" alt="कॉल हिस्ट्री सिंक आयकॉन" loading="lazy">
+<div class="info"><h2>कॉल हिस्ट्री सिंक</h2><p>Google Sign-In ने कॉल हिस्ट्री स्वतःच्या Google Sheet वर अपलोड, तारीख-नाव-नंबर फिल्टर.</p>
+<p class="meta">आवृत्ती 3.0 &nbsp;•&nbsp; आकार 5.27 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/call-history-sync.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
+<article class="card" onclick="showDetail('call-nav-sanga')" tabindex="0" role="button" aria-label="कॉल नाव सांगा माहिती पहा">
+<img class="icon" src="icons/call-nav-sanga.svg" alt="कॉल नाव सांगा आयकॉन" loading="lazy">
+<div class="info"><h2>कॉल नाव सांगा</h2><p>येणाऱ्या कॉलचे नाव मराठीत बोलून सांगण्याचा प्रयत्न करणारे ॲप.</p>
+<p class="meta">आवृत्ती 6.0 &nbsp;•&nbsp; आकार 5.39 MB</p>
+<button class="btn light" type="button">ℹ माहिती पहा</button>
+<a class="btn" href="apps/call-nav-sanga.apk" download onclick="event.stopPropagation()">⬇ डाउनलोड करा</a>
+</div></article>
 </main>
-<section class="note"><div>
-  <strong>Install कसे करावे:</strong> आवडत्या ॲपचे ‘डाउनलोड करा’ बटण दाबा. डाउनलोड झालेली फाइल उघडा.
-  मोबाईलने विचारल्यास ‘या स्रोतावरून install करण्याची परवानगी’ (Unknown apps) द्या आणि Install दाबा.
-  ही ॲप्स Play Store वर नसून थेट इथून मिळतात, त्यामुळे परवानगी विचारली जाऊ शकते.
+<div id="details">
+<section class="detail" id="detail-kapus-vechani" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/kapus-vechani.png" alt="कापूस वेचणी आयकॉन">
+<div><h2>कापूस वेचणी</h2><p class="meta">आवृत्ती 26.0 &nbsp;•&nbsp; आकार 17.16 MB</p>
+<a class="btn" href="apps/kapus-vechani.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>शेतातील कापूस वेचणी आणि रोजंदारी मजुरांचा रोजचा हिशोब एकाच ठिकाणी ठेवण्यासाठी हे ॲप आहे. कोणत्या मजुराने किती दिवस काम केले, किती मजुरी झाली, किती उचल घेतली आणि किती बाकी राहिली हे स्पष्ट दिसते.</p>
+<h3>कसे काम करते?</h3><p>नोंद टाकताच मजुरी आपोआप मोजली जाते. वेचणीचा भाव एकदा टाकला की तोच राहतो आणि टच करून बदलता येतो. कापूस वेचणीचा खर्च व रोजंदारीचा खर्च वेगवेगळा दिसतो. वर्षानुसार हिशोब वेगळा राहतो — चालू वर्ष 2026-27, मागील वर्षे ड्रॉपडाऊनमधून निवडता येतात. Google लॉगिन केल्यावर डेटा आपोआप Google Drive वर जातो; ॲप पुन्हा install केल्यावर लॉगिननंतर डेटा परत येतो.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/kapus-vechani-1.png" target="_blank" rel="noopener"><img src="screenshots/kapus-vechani-1.png" alt="कापूस वेचणी स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/kapus-vechani-2.png" target="_blank" rel="noopener"><img src="screenshots/kapus-vechani-2.png" alt="कापूस वेचणी स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/kapus-vechani-3.png" target="_blank" rel="noopener"><img src="screenshots/kapus-vechani-3.png" alt="कापूस वेचणी स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/kapus-vechani-4.png" target="_blank" rel="noopener"><img src="screenshots/kapus-vechani-4.png" alt="कापूस वेचणी स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>कापूस वेचणी व रोजंदारीच्या नोंदी</li><li>खातेवही — उचल, पैसे दिलेले व बाकी</li><li>तारखेसहित मजूर तक्ता</li><li>दोन तारखा व नावानुसार फिल्टर</li><li>मजुराच्या नावाने PDF हिशोब</li><li>वर्ष निवड व नवीन वर्ष ऍड करणे</li><li>एडिट/डिलीटसाठी चार अंकी पिन</li><li>लाईट / डार्क मोड, मराठी-हिंदी-English</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>ॲप उघडून Google ने लॉगिन करा.</li><li>वेचणीचा भाव व मजुराचे नाव टाकून रोजची नोंद सेव्ह करा.</li><li>खातेवहीत उचल व दिलेले पैसे टाका; बाकी आपोआप दिसेल.</li><li>हवे असल्यास फिल्टर लावून PDF तयार करा.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>इंटरनेट (Google लॉगिन व Drive सिंकसाठी).</p>
+<p><a class="btn" href="apps/kapus-vechani.apk" download>⬇ कापूस वेचणी डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-sheti-kharch" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/sheti-kharch.svg" alt="शेती खर्च आयकॉन">
+<div><h2>शेती खर्च</h2><p class="meta">आवृत्ती 2.0 &nbsp;•&nbsp; आकार 17.03 MB</p>
+<a class="btn" href="apps/sheti-kharch.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>शेतीवर होणारा खर्च — खते, बी-बियाणे, औषधे, नांगरट, रोटर इत्यादी — दिनांकासहित नोंदवण्यासाठी हे ॲप आहे. हंगाम संपल्यावर एकूण खर्च किती झाला हे सहज कळते.</p>
+<h3>कसे काम करते?</h3><p>खर्चाची नोंद टाकताना दिनांक, खर्चाचा प्रकार व रक्कम टाकायची. पावती असल्यास कॅमेऱ्याने स्कॅन करून जोडता येते, स्कॅन करताना आपोआप क्रॉप होते. Google लॉगिननंतर डेटा Drive वर आपोआप सिंक होतो.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/sheti-kharch-1.png" target="_blank" rel="noopener"><img src="screenshots/sheti-kharch-1.png" alt="शेती खर्च स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/sheti-kharch-2.png" target="_blank" rel="noopener"><img src="screenshots/sheti-kharch-2.png" alt="शेती खर्च स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/sheti-kharch-3.png" target="_blank" rel="noopener"><img src="screenshots/sheti-kharch-3.png" alt="शेती खर्च स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/sheti-kharch-4.png" target="_blank" rel="noopener"><img src="screenshots/sheti-kharch-4.png" alt="शेती खर्च स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>दिनांकासहित खर्च नोंदी</li><li>खते, बी-बियाणे, औषधे, नांगरट, रोटर असे प्रकार</li><li>पावती स्कॅन व आपोआप क्रॉप</li><li>एकूण खर्चाची बेरीज</li><li>Google लॉगिन व Drive सिंक</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>ॲप उघडून Google ने लॉगिन करा.</li><li>नवीन खर्च टाका — दिनांक, प्रकार व रक्कम.</li><li>पावती असल्यास स्कॅन करून जोडा.</li><li>एकूण खर्च यादीत पहा.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>कॅमेरा (पावती स्कॅनसाठी), इंटरनेट (Drive सिंकसाठी).</p>
+<p><a class="btn" href="apps/sheti-kharch.apk" download>⬇ शेती खर्च डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-ekadashi-aathavan" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/ekadashi-aathavan.png" alt="एकादशी आठवण आयकॉन">
+<div><h2>एकादशी आठवण</h2><p class="meta">आवृत्ती 1.0 &nbsp;•&nbsp; आकार 6.08 MB</p>
+<a class="btn" href="apps/ekadashi-aathavan.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>एकादशी व संकष्ट चतुर्थी विसरू नये म्हणून हे ॲप आवाजात आठवण करून देते. एकादशीचे नावही सांगितले जाते, उदा. ‘उद्या सफला एकादशी आहे’.</p>
+<h3>कसे काम करते?</h3><p>मुख्य स्क्रीनवर वर ‘श्री गणेशाय नमः’ पट्टा व गणपतीचा फोटो आहे. त्याखाली पुढची एकादशी व पुढची संकष्ट चतुर्थी — नाव, तारीख व किती दिवस राहिले — दिसते. एक एकादशी झाली की त्या जागी आपोआप पुढची एकादशी दिसते. अगोदरच्या दिवशी रात्री ७ वाजता व त्या दिवशी सकाळी ६ वाजता आधी छोटी धून व नंतर आवाजात आठवण होते. २०२७ ते २०२९ च्या तारखा ॲपमध्येच आहेत, इंटरनेट लागत नाही.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/ekadashi-aathavan-1.png" target="_blank" rel="noopener"><img src="screenshots/ekadashi-aathavan-1.png" alt="एकादशी आठवण स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/ekadashi-aathavan-2.png" target="_blank" rel="noopener"><img src="screenshots/ekadashi-aathavan-2.png" alt="एकादशी आठवण स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/ekadashi-aathavan-3.png" target="_blank" rel="noopener"><img src="screenshots/ekadashi-aathavan-3.png" alt="एकादशी आठवण स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/ekadashi-aathavan-4.png" target="_blank" rel="noopener"><img src="screenshots/ekadashi-aathavan-4.png" alt="एकादशी आठवण स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>एकादशी व चतुर्थीचे कार्ड, प्रत्येकाला ऑन/ऑफ</li><li>अगोदरच्या दिवशी रात्री ७ व त्या दिवशी सकाळी ६ अलार्म</li><li>सेटिंगमध्ये प्रत्येक अलार्म वेगळा ऑन/ऑफ</li><li>आवाज तरुण मुलीचा किंवा तरुण मुलाचा</li><li>आवाज कमी-जास्त व आवाज तपासणी</li><li>मराठी / हिंदी / English</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>ॲप उघडा; पुढची एकादशी व चतुर्थी दिसेल.</li><li>हवे ते अलार्म ऑन ठेवा.</li><li>सेटिंग (☰) मध्ये आवाज व भाषा निवडा.</li><li>बॅटरी ऑप्टिमायझेशन बंद व Autostart चालू करा, म्हणजे ॲप बंद असतानाही बरोबर वेळेला बोलेल.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>अलार्म व नोटिफिकेशनची परवानगी; बॅटरी ऑप्टिमायझेशन बंद करणे व Autostart चालू करणे उपयोगी.</p>
+<p><a class="btn" href="apps/ekadashi-aathavan.apk" download>⬇ एकादशी आठवण डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-copy-save" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/copy-save.svg" alt="कॉपी सेव आयकॉन">
+<div><h2>कॉपी सेव</h2><p class="meta">आवृत्ती 2.0 &nbsp;•&nbsp; आकार 5.75 MB</p>
+<a class="btn" href="apps/copy-save.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>मोबाईलमध्ये कॉपी केलेला महत्त्वाचा मजकूर हरवू नये म्हणून तो ॲपमध्ये सेव्ह करून ठेवण्यासाठी हे ॲप आहे.</p>
+<h3>कसे काम करते?</h3><p>ॲप उघडल्यावर कॉपी केलेला नवीन मजकूर आपोआप सेव्ह होतो. प्रत्येक नोंदीचे शीर्षक म्हणजे कोणत्या ॲपमधून कॉपी केला त्याचे नाव + तारीख-वेळ. Share मधून किंवा हाताने पेस्ट करूनही सेव्ह करता येतो. मुख्य स्क्रीनवर रिफ्रेश बटण आहे — दाबल्यावर नवीन कॉपी सेव्ह होऊन राहिलेला डेटा Google Drive वर अपलोड होतो. लॉगिन व लॉगआऊट, बॅटरी ऑप्टिमायझेशन व व्हाईट/डार्क मोड सेटिंगमध्ये (☰) आहेत.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/copy-save-1.png" target="_blank" rel="noopener"><img src="screenshots/copy-save-1.png" alt="कॉपी सेव स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/copy-save-2.png" target="_blank" rel="noopener"><img src="screenshots/copy-save-2.png" alt="कॉपी सेव स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/copy-save-3.png" target="_blank" rel="noopener"><img src="screenshots/copy-save-3.png" alt="कॉपी सेव स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/copy-save-4.png" target="_blank" rel="noopener"><img src="screenshots/copy-save-4.png" alt="कॉपी सेव स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>कॉपी केलेला मजकूर आपोआप सेव्ह</li><li>नोंदीला ॲपचे नाव + तारीख-वेळ</li><li>Share → कॉपी सेव व मॅन्युअल पेस्ट</li><li>शोध, पुन्हा कॉपी, शेअर, एडिट, डिलीट</li><li>रिफ्रेश बटण व Drive वर आपोआप sync</li><li>व्हाईट / डार्क मोड, मराठी-हिंदी-English</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>कोणत्याही ॲपमध्ये मजकूर कॉपी करा.</li><li>‘कॉपी सेव’ उघडा — मजकूर आपोआप सेव्ह होईल.</li><li>सेटिंगमध्ये Google लॉगिन करा, म्हणजे डेटा Drive वर जाईल.</li><li>स्रोत ॲपचे नाव बरोबर येण्यासाठी Accessibility ऑप्शन चालू करा.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>Accessibility ऑप्शन (ऐच्छिक, स्रोत ॲपचे नाव कळण्यासाठी), इंटरनेट (Drive सिंकसाठी). Android च्या मर्यादेमुळे कॉपी केल्याकेल्या लगेच सेव्ह होईलच असे नाही; तेव्हा ॲप उघडल्यावर सेव्ह होतो.</p>
+<p><a class="btn" href="apps/copy-save.apk" download>⬇ कॉपी सेव डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-akashvani-radio" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/akashvani-radio.svg" alt="आकाशवाणी रेडिओ आयकॉन">
+<div><h2>आकाशवाणी रेडिओ</h2><p class="meta">आवृत्ती 10.0 &nbsp;•&nbsp; आकार 5.81 MB</p>
+<a class="btn" href="apps/akashvani-radio.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>भारतभरची आकाशवाणी केंद्रे एकाच ॲपमध्ये ऐकण्यासाठी हे ॲप आहे. मराठी केंद्रे सर्वात वर दिसतात.</p>
+<h3>कसे काम करते?</h3><p>एकूण २७७ केंद्रे व ३४ भाषा आहेत. केंद्रावर टच केल्यावर रेडिओ चालू होतो; स्क्रीन बंद असली तरी चालू राहतो. मागील/पुढील बटणांनी सिरीयल क्रमाने केंद्रे बदलता येतात. वर आकाशवाणी टॉवरचा फोटो दिसतो. फोन आल्यावर रेडिओ बंद होतो व कॉल संपल्यावर आपोआप चालू होतो. शेवटचे ऐकलेले केंद्र सुरुवातीला दिसते. रेकॉर्डिंगमध्ये फक्त रेडिओचाच आवाज, केंद्राचे नाव व तारीख देऊन Download फोल्डरमध्ये सेव्ह होतो.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/akashvani-radio-1.png" target="_blank" rel="noopener"><img src="screenshots/akashvani-radio-1.png" alt="आकाशवाणी रेडिओ स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/akashvani-radio-2.png" target="_blank" rel="noopener"><img src="screenshots/akashvani-radio-2.png" alt="आकाशवाणी रेडिओ स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/akashvani-radio-3.png" target="_blank" rel="noopener"><img src="screenshots/akashvani-radio-3.png" alt="आकाशवाणी रेडिओ स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/akashvani-radio-4.png" target="_blank" rel="noopener"><img src="screenshots/akashvani-radio-4.png" alt="आकाशवाणी रेडिओ स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>२७७ आकाशवाणी केंद्रे, ३४ भाषा</li><li>मराठी केंद्रांना प्राधान्य, शोध व आवडती केंद्रे</li><li>स्क्रीन बंद असतानाही रेडिओ</li><li>मागील / प्ले-पॉज / पुढील बटणे</li><li>रेडिओचे रेकॉर्डिंग</li><li>कॉल आल्यावर बंद, संपल्यावर आपोआप चालू</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>ॲप उघडा; शेवटचे केंद्र दिसेल.</li><li>यादीतून केंद्र निवडा किंवा शोधा.</li><li>प्ले दाबा; स्क्रीन बंद केली तरी रेडिओ चालू राहील.</li><li>रेकॉर्ड करायचे असल्यास लाल टिंब दाबा.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>इंटरनेट (रेडिओ ऐकण्यासाठी), फोन स्थिती (कॉल आल्यावर रेडिओ थांबवण्यासाठी).</p>
+<p><a class="btn" href="apps/akashvani-radio.apk" download>⬇ आकाशवाणी रेडिओ डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-vel-sanga" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/vel-sanga.svg" alt="वेळ सांगा आयकॉन">
+<div><h2>वेळ सांगा</h2><p class="meta">आवृत्ती 5.0 &nbsp;•&nbsp; आकार 3.50 MB</p>
+<a class="btn" href="apps/vel-sanga.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>घड्याळ न पाहता दर तासाला वेळ ऐकण्यासाठी हे ॲप आहे.</p>
+<h3>कसे काम करते?</h3><p>दर तासाला आधी छोटी धून वाजते व नंतर प्रहारासह वेळ बोलली जाते. घड्याळ फक्त १२ तासांचे आहे — १४, १५ असे नाही. लाईव्ह सेकंद नाहीत. आवाज तरुण मुलीचा किंवा तरुण मुलाचा निवडता येतो, वेगवेगळ्या धुनी व आवाज कमी-जास्त करण्याचा ऑप्शन आहे. निवडलेल्या भाषेत संपूर्ण ॲप व वेळ दोन्ही असतात.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/vel-sanga-1.png" target="_blank" rel="noopener"><img src="screenshots/vel-sanga-1.png" alt="वेळ सांगा स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/vel-sanga-2.png" target="_blank" rel="noopener"><img src="screenshots/vel-sanga-2.png" alt="वेळ सांगा स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/vel-sanga-3.png" target="_blank" rel="noopener"><img src="screenshots/vel-sanga-3.png" alt="वेळ सांगा स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/vel-sanga-4.png" target="_blank" rel="noopener"><img src="screenshots/vel-sanga-4.png" alt="वेळ सांगा स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>दर तासाला धून + वेळ</li><li>मराठी / हिंदी / English</li><li>तरुण मुलगी / तरुण मुलगा आवाज</li><li>धुनीचे प्रकार व आवाज कमी-जास्त</li><li>१२ तासांचे घड्याळ</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>ॲप उघडून भाषा व आवाज निवडा.</li><li>धून निवडा व आवाज तपासा.</li><li>अलार्म ऑन करा; दर तासाला वेळ बोलेल.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>अलार्म व नोटिफिकेशनची परवानगी.</p>
+<p><a class="btn" href="apps/vel-sanga.apk" download>⬇ वेळ सांगा डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-battery-sanga" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/battery-sanga.svg" alt="बॅटरी सांगा आयकॉन">
+<div><h2>बॅटरी सांगा</h2><p class="meta">आवृत्ती 2.0 &nbsp;•&nbsp; आकार 546 KB</p>
+<a class="btn" href="apps/battery-sanga.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>चार्जर वेळेवर बंद करायला व बॅटरी कमी झाल्यावर जपून वापरायला आठवण करणारे ॲप.</p>
+<h3>कसे काम करते?</h3><p>बॅटरी १००% चार्ज झाल्यावर ‘आपल्या मोबाईलची बॅटरी पूर्ण चार्ज झाली आहे, चार्जर बंद करा’ आणि २०% वर आल्यावर ‘आपल्या मोबाईलची बॅटरी 20% राहिली आहे, जपून वापर करा’ असे मोबाईल बोलतो. आवाज तरुण मुलीचा किंवा पुरुषाचा, मराठी-हिंदी-English मध्ये. ॲप बंद असतानाही तपासणी होते व ‘शेवटची तपासणी’ माहिती दिसते.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/battery-sanga-1.png" target="_blank" rel="noopener"><img src="screenshots/battery-sanga-1.png" alt="बॅटरी सांगा स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/battery-sanga-2.png" target="_blank" rel="noopener"><img src="screenshots/battery-sanga-2.png" alt="बॅटरी सांगा स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/battery-sanga-3.png" target="_blank" rel="noopener"><img src="screenshots/battery-sanga-3.png" alt="बॅटरी सांगा स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/battery-sanga-4.png" target="_blank" rel="noopener"><img src="screenshots/battery-sanga-4.png" alt="बॅटरी सांगा स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>१००% वर चार्जर बंद करण्याचा संदेश</li><li>२०% वर जपून वापरण्याचा संदेश</li><li>मुलगी / पुरुष आवाज, आवाज कमी-जास्त</li><li>मराठी / हिंदी / English</li><li>शेवटची तपासणी माहिती</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>ॲप उघडून भाषा व आवाज निवडा.</li><li>आवाज तपासणी बटणाने आवाज ऐका.</li><li>बॅटरी ऑप्टिमायझेशन बंद व Autostart चालू करा.</li><li>चार्जर लावल्यावर १००% ला आपोआप बोलेल.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>बॅटरी ऑप्टिमायझेशन बंद करणे व Autostart चालू करणे उपयोगी.</p>
+<p><a class="btn" href="apps/battery-sanga.apk" download>⬇ बॅटरी सांगा डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-calculator" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/calculator.png" alt="कॅल्क्युलेटर आयकॉन">
+<div><h2>कॅल्क्युलेटर</h2><p class="meta">आवृत्ती 5.0 &nbsp;•&nbsp; आकार 4.47 MB</p>
+<a class="btn" href="apps/calculator.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>रोजच्या हिशोबासाठी मोठ्या व स्पष्ट आकड्यांचा कॅल्क्युलेटर.</p>
+<h3>कसे काम करते?</h3><p>पूर्ण स्क्रीनभर मोठे आकडे व खऱ्या कॅल्क्युलेटरसारखी बटणे व आवाज आहे. M+, M−, MR, MC आहेत. = दाबल्यावर वर छोटा पॉप-अप येतो, त्यातून नाव देऊन हिशोब सेव्ह करता येतो. मागील/पुढील बटणांनी आधीचे हिशोब सिरीयल क्रमाने तपासता येतात. पूर्ण सिल्वर मांडणी व मोठे + चिन्ह आहे.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/calculator-1.png" target="_blank" rel="noopener"><img src="screenshots/calculator-1.png" alt="कॅल्क्युलेटर स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/calculator-2.png" target="_blank" rel="noopener"><img src="screenshots/calculator-2.png" alt="कॅल्क्युलेटर स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/calculator-3.png" target="_blank" rel="noopener"><img src="screenshots/calculator-3.png" alt="कॅल्क्युलेटर स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/calculator-4.png" target="_blank" rel="noopener"><img src="screenshots/calculator-4.png" alt="कॅल्क्युलेटर स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>मोठे व स्पष्ट आकडे</li><li>M+ / M− / MR / MC</li><li>नाव देऊन हिशोब सेव्ह</li><li>मागील / पुढील हिशोब तपासणी</li><li>मराठी / English</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>आकडे टाकून हिशोब करा.</li><li>= दाबल्यावर नाव देऊन सेव्ह करा.</li><li>मागील/पुढील बटणांनी जुने हिशोब पहा.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>विशेष परवानगी नाही.</p>
+<p><a class="btn" href="apps/calculator.apk" download>⬇ कॅल्क्युलेटर डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-jamin-mojani" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/jamin-mojani.svg" alt="जमीन मोजणी आयकॉन">
+<div><h2>जमीन मोजणी</h2><p class="meta">आवृत्ती 1.0 &nbsp;•&nbsp; आकार 6.80 MB</p>
+<a class="btn" href="apps/jamin-mojani.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>शेताचे क्षेत्रफळ व अंतर मोबाईलवरून मोजण्यासाठी हे ॲप आहे.</p>
+<h3>कसे काम करते?</h3><p>नकाशावर टच करून बिंदू टाकता येतात किंवा GPS ने चालत मोजणी करता येते. क्षेत्रफळ एकर-गुंठ्यात, अंतर, वर्तुळ व आयत मोजणी आहे. उपग्रह, संमिश्र, साधा व भूप्रदेश असे नकाशाचे प्रकार, ठिकाण शोध, बिंदू हलवणे/काढणे, Undo/Redo व KML/GPX/CSV/PDF/PNG export आहे. नकाशासाठी इंटरनेट लागते; GPS मोजणी ऑफलाइन चालते.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/jamin-mojani-1.png" target="_blank" rel="noopener"><img src="screenshots/jamin-mojani-1.png" alt="जमीन मोजणी स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/jamin-mojani-2.png" target="_blank" rel="noopener"><img src="screenshots/jamin-mojani-2.png" alt="जमीन मोजणी स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/jamin-mojani-3.png" target="_blank" rel="noopener"><img src="screenshots/jamin-mojani-3.png" alt="जमीन मोजणी स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/jamin-mojani-4.png" target="_blank" rel="noopener"><img src="screenshots/jamin-mojani-4.png" alt="जमीन मोजणी स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>GPS व नकाशावर बिंदू मोजणी</li><li>क्षेत्रफळ एकर-गुंठ्यात</li><li>अंतर, वर्तुळ, आयत मोजणी</li><li>नकाशाचे प्रकार व ठिकाण शोध</li><li>Export: KML, GPX, CSV, PDF, PNG</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>ॲप उघडून Location परवानगी द्या.</li><li>शेताच्या कोपऱ्यांवर बिंदू टाका किंवा चालत मोजा.</li><li>क्षेत्रफळ व अंतर स्क्रीनवर दिसेल.</li><li>हवे असल्यास PDF/PNG export करा.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>Location (GPS) परवानगी; नकाशासाठी इंटरनेट.</p>
+<p><a class="btn" href="apps/jamin-mojani.apk" download>⬇ जमीन मोजणी डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-majhi-guntavanuk" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/majhi-guntavanuk.svg" alt="माझी गुंतवणूक आयकॉन">
+<div><h2>माझी गुंतवणूक</h2><p class="meta">आवृत्ती 5.0 &nbsp;•&nbsp; आकार 8.90 MB</p>
+<a class="btn" href="apps/majhi-guntavanuk.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>शेअर व म्युच्युअल फंडची गुंतवणूक एकाच ठिकाणी पाहण्यासाठी हे ॲप आहे.</p>
+<h3>कसे काम करते?</h3><p>वेगवेगळे पोर्टफोलिओ ठेवता येतात. एकूण व आजचा नफा-तोटा रुपये व टक्केवारीत दिसतो. बाजारवेळेत दर ५ सेकंदांनी किंमती अद्ययावत होतात. शेअर जोडताना फक्त संख्या, खरेदी किंमत व खरेदी दिनांक हे तीन रकाने आहेत. मराठी बातम्या, Google लॉगिन व Drive auto-sync आहे.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/majhi-guntavanuk-1.png" target="_blank" rel="noopener"><img src="screenshots/majhi-guntavanuk-1.png" alt="माझी गुंतवणूक स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/majhi-guntavanuk-2.png" target="_blank" rel="noopener"><img src="screenshots/majhi-guntavanuk-2.png" alt="माझी गुंतवणूक स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/majhi-guntavanuk-3.png" target="_blank" rel="noopener"><img src="screenshots/majhi-guntavanuk-3.png" alt="माझी गुंतवणूक स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/majhi-guntavanuk-4.png" target="_blank" rel="noopener"><img src="screenshots/majhi-guntavanuk-4.png" alt="माझी गुंतवणूक स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>वेगवेगळे पोर्टफोलिओ</li><li>एकूण व आजचा नफा-तोटा ₹ व % मध्ये</li><li>बाजारवेळेत लाईव्ह किंमती</li><li>मराठी बातम्या</li><li>Google लॉगिन व Drive सिंक</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>ॲप उघडून Google लॉगिन करा.</li><li>शेअर जोडा — संख्या, खरेदी किंमत, दिनांक.</li><li>पोर्टफोलिओत नफा-तोटा पहा.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>इंटरनेट (किंमती व बातम्यांसाठी).</p>
+<p><a class="btn" href="apps/majhi-guntavanuk.apk" download>⬇ माझी गुंतवणूक डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-call-history-sync" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/call-history-sync.svg" alt="कॉल हिस्ट्री सिंक आयकॉन">
+<div><h2>कॉल हिस्ट्री सिंक</h2><p class="meta">आवृत्ती 3.0 &nbsp;•&nbsp; आकार 5.27 MB</p>
+<a class="btn" href="apps/call-history-sync.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>मोबाईलची कॉल हिस्ट्री स्वतःच्या Google Sheet मध्ये सुरक्षित ठेवण्यासाठी हे ॲप आहे.</p>
+<h3>कसे काम करते?</h3><p>कोणत्याही मोबाईलमध्ये install करून Google Sign-In केले की त्याच Gmail च्या Google Sheet वर येणारे, जाणारे व मिस्ड कॉल आपोआप अपलोड होतात. पहिल्या सिंकला संपूर्ण अगोदरची हिस्ट्री, नंतर फक्त नवीन कॉल. सिंकचे ऑप्शन: कॉल संपल्यावर लगेच, दर तासाला किंवा रोज रात्री ठराविक वेळेला; हाताने सिंकचे बटनही आहे. दोन तारखा, नाव व नंबरनुसार फिल्टर, एकूण कॉल व बोलण्याचा वेळ दिसतो.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/call-history-sync-1.png" target="_blank" rel="noopener"><img src="screenshots/call-history-sync-1.png" alt="कॉल हिस्ट्री सिंक स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/call-history-sync-2.png" target="_blank" rel="noopener"><img src="screenshots/call-history-sync-2.png" alt="कॉल हिस्ट्री सिंक स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/call-history-sync-3.png" target="_blank" rel="noopener"><img src="screenshots/call-history-sync-3.png" alt="कॉल हिस्ट्री सिंक स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/call-history-sync-4.png" target="_blank" rel="noopener"><img src="screenshots/call-history-sync-4.png" alt="कॉल हिस्ट्री सिंक स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>Google Sign-In ने Sheet वर सिंक</li><li>पहिल्यांदा पूर्ण हिस्ट्री, नंतर फक्त नवीन</li><li>सिंकचे तीन ऑप्शन व हाताने सिंक</li><li>तारीख, नाव, नंबर फिल्टर</li><li>मराठी / हिंदी / English</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>ॲप install करून Google Sign-In करा.</li><li>कॉल हिस्ट्रीची परवानगी द्या.</li><li>सिंक ऑप्शन निवडा किंवा हाताने सिंक करा.</li><li>Sheet मध्ये कॉल पहा; ॲपमध्ये फिल्टर लावा.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>कॉल हिस्ट्री वाचण्याची परवानगी, इंटरनेट व Google लॉगिन.</p>
+<p><a class="btn" href="apps/call-history-sync.apk" download>⬇ कॉल हिस्ट्री सिंक डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+<section class="detail" id="detail-call-nav-sanga" hidden>
+<button class="btn light" type="button" onclick="showList()">← मागे</button>
+<div class="dhead"><img class="icon big" src="icons/call-nav-sanga.svg" alt="कॉल नाव सांगा आयकॉन">
+<div><h2>कॉल नाव सांगा</h2><p class="meta">आवृत्ती 6.0 &nbsp;•&nbsp; आकार 5.39 MB</p>
+<a class="btn" href="apps/call-nav-sanga.apk" download>⬇ डाउनलोड करा</a></div></div>
+<h3>हे ॲप काय करते?</h3><p>कॉल आल्यावर स्क्रीन न पाहता कोणाचा कॉल आहे हे ऐकण्यासाठी हे ॲप आहे.</p>
+<h3>कसे काम करते?</h3><p>फक्त सामान्य येणाऱ्या कॉलचे स्क्रीनवरील नाव, रिंगटोन तात्पुरता कमी करून, स्पष्ट मराठीत एकदा सांगायचे अशी याची रचना आहे. जादा ऑप्शन नाहीत; आवाज कमी-जास्त व आवाज तपासणी आहे. प्रामाणिक नोंद: काही मोबाईलवर परवानग्या चालू असूनही कॉलवर नाव बोलले गेले नाही, त्यामुळे तुमच्या मोबाईलवर तपासून पहा.</p>
+<h3>स्क्रीनशॉट</h3><p class="meta">फोटोवर क्लिक केल्यावर मोठा दिसेल.</p>
+<div class="shots"><a href="screenshots/call-nav-sanga-1.png" target="_blank" rel="noopener"><img src="screenshots/call-nav-sanga-1.png" alt="कॉल नाव सांगा स्क्रीनशॉट 1" loading="lazy"></a><a href="screenshots/call-nav-sanga-2.png" target="_blank" rel="noopener"><img src="screenshots/call-nav-sanga-2.png" alt="कॉल नाव सांगा स्क्रीनशॉट 2" loading="lazy"></a><a href="screenshots/call-nav-sanga-3.png" target="_blank" rel="noopener"><img src="screenshots/call-nav-sanga-3.png" alt="कॉल नाव सांगा स्क्रीनशॉट 3" loading="lazy"></a><a href="screenshots/call-nav-sanga-4.png" target="_blank" rel="noopener"><img src="screenshots/call-nav-sanga-4.png" alt="कॉल नाव सांगा स्क्रीनशॉट 4" loading="lazy"></a></div>
+<h3>मुख्य ऑप्शन</h3><ul><li>येणाऱ्या कॉलचे नाव मराठीत</li><li>आवाज कमी-जास्त</li><li>आवाज तपासणी बटण</li><li>जादा ऑप्शन नाहीत</li></ul>
+<h3>कसे वापरायचे?</h3><ol><li>ॲप उघडून सर्व परवानग्या द्या.</li><li>आवाज तपासणीने आवाज ऐका.</li><li>कॉल आल्यावर नाव बोलते का तपासा.</li></ol>
+<h3>कोणत्या परवानग्या लागतात?</h3><p>कॉल ओळख व नोटिफिकेशनची परवानगी.</p>
+<p><a class="btn" href="apps/call-nav-sanga.apk" download>⬇ कॉल नाव सांगा डाउनलोड करा</a></p>
+<button class="btn light" type="button" onclick="showList()">← सर्व ॲप्सकडे मागे</button>
+</section>
+</div>
+<section class="note" id="note"><div>
+<strong>Install कसे करावे:</strong> आवडत्या ॲपचे ‘डाउनलोड करा’ बटण दाबा. डाउनलोड झालेली फाइल उघडा.
+मोबाईलने विचारल्यास ‘या स्रोतावरून install करण्याची परवानगी’ (Unknown apps) द्या आणि Install दाबा.
+ही ॲप्स Play Store वर नसून थेट इथून मिळतात, त्यामुळे परवानगी विचारली जाऊ शकते.
 </div></section>
-<footer>एकूण 12 ॲप्स • सर्व ॲप्स मराठीत वापरण्यासाठी तयार केले आहेत.</footer>
+<footer>एकूण 12 ॲप्स - सर्व ॲप्स मराठीत वापरण्यासाठी तयार केले आहेत.</footer>
+<script>
+function showDetail(slug){
+  document.getElementById('list').style.display='none';
+  document.getElementById('note').style.display='none';
+  document.querySelectorAll('.detail').forEach(function(e){e.hidden=true;});
+  var d=document.getElementById('detail-'+slug);
+  if(d){d.hidden=false;}
+  window.scrollTo(0,0);
+  if(history.replaceState){history.replaceState(null,'','#'+slug);}
+}
+function showList(){
+  document.querySelectorAll('.detail').forEach(function(e){e.hidden=true;});
+  document.getElementById('list').style.display='';
+  document.getElementById('note').style.display='';
+  window.scrollTo(0,0);
+  if(history.replaceState){history.replaceState(null,'',' ');}
+}
+document.querySelectorAll('.card').forEach(function(c){
+  c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click();}});
+});
+if(location.hash.length>1){showDetail(location.hash.slice(1));}
+</script>
 </body>
 </html>
